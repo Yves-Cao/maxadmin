@@ -1,1 +1,0 @@
-import{cA as r}from"./index-652c7905.js";const s=async e=>{let a=await r.post("/admin/report/deal",e);return a.data.code===0?a.data.data:Promise.reject(new Error(a.data.message))},o=async e=>{let a=await r.post("/admin/report/asyncDownDealTxReport",e);return a.data.code===0?a.data:Promise.reject(new Error(a.data.message))};export{s as G,o as a};
